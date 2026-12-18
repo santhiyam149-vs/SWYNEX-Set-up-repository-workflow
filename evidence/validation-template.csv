@@ -1,0 +1,5 @@
+
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accept valid CSV data,VALIDATION PASSED,PASS,normal-test.png
+T02,Missing or empty input,Reject input with missing required field,VALIDATION FAILED - Missing status,PASS,missing-status-test.png
+T03,Constraint violation,Reject input with invalid status,VALIDATION FAILED - Invalid status,PASS,invalid-status-test.png
